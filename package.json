@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "tailwindcss": "^4.1.18"
+  },
+  "name": "final_year_project",
+  "version": "1.0.0",
+  "description": "Sure. Here’s a concise `useEffect` snippet for each endpoint using **axios** with the required `ngrok-skip-browser-warning` header:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KAVIN-KJ/Final_Year_Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KAVIN-KJ/Final_Year_Project/issues"
+  },
+  "homepage": "https://github.com/KAVIN-KJ/Final_Year_Project#readme"
+}

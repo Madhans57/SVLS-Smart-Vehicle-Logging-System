@@ -1,0 +1,28 @@
+BLACK = 3.3V
+WHITE = GND
+BROWN = SCK (d5)
+RED = MOSI (D23)
+ORANAGE = MISO (D19)
+YELLOW = RST (D22)
+GREEN = SDA (D5)
+
+SDA / SS  → D1  (GPIO5)
+SCK       → D5  (GPIO18)
+MOSI      → D7  (GPIO23)
+MISO      → D6  (GPIO19)
+RST       → D2  (GPIO4)
+VCC       → 3.3V
+GND       → GND
+
+
+| RFID Pin | Wire Color | ESP32 Label | Actual GPIO | Notes                           |
+| -------- | ---------- | ----------- | ----------- | ------------------------------- |
+| VCC      | **Black**  | 3.3V        | —           | Power (never 5V)                |
+| GND      | **White**  | GND         | —           | Common ground                   |
+| SCK      | **Brown**  | D18         | **GPIO18**  | SPI clock                       |
+| MOSI     | **Red**    | D23         | **GPIO23**  | SPI data (Master Out, Slave In) |
+| MISO     | **Orange** | D19         | **GPIO19**  | SPI data (Master In, Slave Out) |
+| RST      | **Yellow** | D22         | **GPIO22**  | Reset pin                       |
+| SDA / SS | **Green**  | D5          | **GPIO5**   | SPI chip-select                 |
+
+
